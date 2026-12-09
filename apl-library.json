@@ -1,18 +1,19 @@
 {
-  "name": "langsmith",
-  "version": "1.0.0",
-  "title": "مكتبة langsmith للغة APL",
-  "description": "مراقبة تطبيقات النماذج اللغوية. كلمات عربية للغة APL تلف حزمة langsmith.",
-  "entry": "langsmith_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langsmith"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langsmith"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langsmith"
+ "name": "langsmith",
+ "version": "1.0.0",
+ "title": "مكتبة langsmith للغة APL",
+ "description": "مراقبة تطبيقات النماذج اللغوية. كلمات عربية للغة APL تلف حزمة langsmith.",
+ "entry": "langsmith_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langsmith"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langsmith"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langsmith",
+ "package": "langsmith"
 }
